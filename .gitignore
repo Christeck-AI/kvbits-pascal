@@ -1,0 +1,8 @@
+*.so
+*.pt
+*.bin
+__pycache__/
+venv/
+models/
+codec/*.pt
+codec/*.bin

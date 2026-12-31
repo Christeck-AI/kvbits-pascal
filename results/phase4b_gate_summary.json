@@ -1,0 +1,195 @@
+{
+ "needle": {
+  "cell": {
+   "en-32768": {
+    "exact": 1.0,
+    "n_exact": 40,
+    "codec": 1.0,
+    "n_codec": 40,
+    "retention": 1.0
+   },
+   "en-65536": {
+    "exact": 0.975,
+    "n_exact": 40,
+    "codec": 0.975,
+    "n_codec": 40,
+    "retention": 1.0
+   },
+   "en-8192": {
+    "exact": 1.0,
+    "n_exact": 40,
+    "codec": 0.9,
+    "n_codec": 40,
+    "retention": 0.9
+   },
+   "es-32768": {
+    "exact": 1.0,
+    "n_exact": 40,
+    "codec": 0.95,
+    "n_codec": 40,
+    "retention": 0.95
+   },
+   "es-65536": {
+    "exact": 0.975,
+    "n_exact": 40,
+    "codec": 0.875,
+    "n_codec": 40,
+    "retention": 0.8974358974358975
+   },
+   "es-8192": {
+    "exact": 0.975,
+    "n_exact": 40,
+    "codec": 0.95,
+    "n_codec": 40,
+    "retention": 0.9743589743589743
+   }
+  },
+  "family": {
+   "en-mk": {
+    "exact": 1.0,
+    "n_exact": 30,
+    "codec": 0.9333333333333333,
+    "n_codec": 30,
+    "retention": 0.9333333333333333
+   },
+   "en-mv": {
+    "exact": 1.0,
+    "n_exact": 30,
+    "codec": 0.9333333333333333,
+    "n_codec": 30,
+    "retention": 0.9333333333333333
+   },
+   "en-s": {
+    "exact": 1.0,
+    "n_exact": 30,
+    "codec": 1.0,
+    "n_codec": 30,
+    "retention": 1.0
+   },
+   "en-vt": {
+    "exact": 0.9666666666666667,
+    "n_exact": 30,
+    "codec": 0.9666666666666667,
+    "n_codec": 30,
+    "retention": 1.0
+   },
+   "es-mk": {
+    "exact": 1.0,
+    "n_exact": 30,
+    "codec": 0.9666666666666667,
+    "n_codec": 30,
+    "retention": 0.9666666666666667
+   },
+   "es-mv": {
+    "exact": 1.0,
+    "n_exact": 30,
+    "codec": 0.9666666666666667,
+    "n_codec": 30,
+    "retention": 0.9666666666666667
+   },
+   "es-s": {
+    "exact": 0.9666666666666667,
+    "n_exact": 30,
+    "codec": 0.9666666666666667,
+    "n_codec": 30,
+    "retention": 1.0
+   },
+   "es-vt": {
+    "exact": 0.9666666666666667,
+    "n_exact": 30,
+    "codec": 0.8,
+    "n_codec": 30,
+    "retention": 0.8275862068965517
+   }
+  },
+  "lang": {
+   "en": {
+    "exact": 0.9916666666666667,
+    "n_exact": 120,
+    "codec": 0.9583333333333334,
+    "n_codec": 120,
+    "retention": 0.9663865546218487
+   },
+   "es": {
+    "exact": 0.9833333333333333,
+    "n_exact": 120,
+    "codec": 0.925,
+    "n_codec": 120,
+    "retention": 0.940677966101695
+   }
+  },
+  "all": {
+   "all": {
+    "exact": 0.9875,
+    "n_exact": 240,
+    "codec": 0.9416666666666667,
+    "n_codec": 240,
+    "retention": 0.9535864978902953
+   }
+  },
+  "timing_exact": {
+   "8192": {
+    "prompt_tok_mean": 7494.525,
+    "secs_mean": 4.483625,
+    "secs_total": 358.69
+   },
+   "32768": {
+    "prompt_tok_mean": 32429.7875,
+    "secs_mean": 17.044625,
+    "secs_total": 1363.57
+   },
+   "65536": {
+    "prompt_tok_mean": 64000.9625,
+    "secs_mean": 33.511125,
+    "secs_total": 2680.89
+   }
+  },
+  "timing_codec": {
+   "8192": {
+    "prompt_tok_mean": 7258.4125,
+    "secs_mean": 5.05975,
+    "secs_total": 404.78000000000003
+   },
+   "32768": {
+    "prompt_tok_mean": 31745.9125,
+    "secs_mean": 18.341874999999998,
+    "secs_total": 1467.35
+   },
+   "65536": {
+    "prompt_tok_mean": 64000.9625,
+    "secs_mean": 35.981,
+    "secs_total": 2878.48
+   }
+  }
+ },
+ "kl_tf": {
+  "es-4096": {
+   "n": 32,
+   "kl_mean": 0.2671041896839446,
+   "kl_median": 0.12654562421388682,
+   "kl_max": 2.7936410453216283,
+   "top1_agreement": 0.8125
+  },
+  "es-16384": {
+   "n": 16,
+   "kl_mean": 2.4512649240131363,
+   "kl_median": 1.8018401332566067,
+   "kl_max": 17.052722583539456,
+   "top1_agreement": 0.5
+  },
+  "en-4096": {
+   "n": 32,
+   "kl_mean": 0.19548414088260532,
+   "kl_median": 0.05525567730854449,
+   "kl_max": 1.7497251832470007,
+   "top1_agreement": 0.8125
+  },
+  "en-16384": {
+   "n": 16,
+   "kl_mean": 1.6593998427059604,
+   "kl_median": 1.010184232365966,
+   "kl_max": 4.954450863590101,
+   "top1_agreement": 0.625
+  }
+ }
+}

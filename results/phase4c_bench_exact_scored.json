@@ -1,0 +1,182 @@
+[
+ {
+  "id": "cpp-downmix",
+  "runner": "cpp",
+  "pass": false,
+  "error": "runner error: FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "cpp-ring-buffer",
+  "runner": "cpp",
+  "pass": false,
+  "error": "runner error: FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "cpp-rms",
+  "runner": "cpp",
+  "pass": false,
+  "error": "runner error: FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "cpp-vad-gate",
+  "runner": "cpp",
+  "pass": false,
+  "error": "runner error: FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "java-guarded-release",
+  "runner": "java",
+  "pass": false,
+  "error": "runner error: FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "java-model-name",
+  "runner": "java",
+  "pass": false,
+  "error": "runner error: FileNotFoundError(2, 'No such file or directory')"
+ },
+ {
+  "id": "js-abi-filters",
+  "runner": "node-js",
+  "pass": false,
+  "error": "ultConfig {\\n        ndk {\\n            abiFilters \"arm64-v8a\", \"x86_64\"\\n        }\\n        applicationId \"com.christeck.aidiary\"\\n        minSdkVersion 24\\n    }\\n    buildTypes {\\n        release { ndk { debugSymbolLevel \"FULL\" } }\\n    }\\n}\\n',\n    operator: 'strictEqual',\n    diff: 'simple'\n  }"
+ },
+ {
+  "id": "js-manifest-perms",
+  "runner": "node-js",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "js-ndk-pin",
+  "runner": "node-js",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "sql-add-importance",
+  "runner": "sql",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "sql-latest-per-category",
+  "runner": "sql",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-async-timeout",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-birth-confidence",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-circadian",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-contradiction-parse",
+  "runner": "node-ts",
+  "pass": false,
+  "error": "\u2139 pass 0\n\u2139 fail 1\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 166.305746\n\n\u2716 failing tests:\n\ntest at verdict.test.ts:1:1\n\u2716 verdict.test.ts (154.661231ms)\n  'test failed'"
+ },
+ {
+  "id": "ts-crisis-detect",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-dedupe-facts",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-entitlement",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-extract-json",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-fill-template",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-gad7",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-history-budget",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-memory-decay",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-pagination",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-recency-boost",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-retry-backoff",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-seed-selection",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-semaphore-sources",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-serial-queue",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ },
+ {
+  "id": "ts-tts-sanitize",
+  "runner": "node-ts",
+  "pass": true,
+  "error": ""
+ }
+]
